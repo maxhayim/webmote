@@ -1,6 +1,6 @@
 name: Bluetooth page
 
-# Publishes the remote page on GitHub Pages, where it works over Bluetooth (browsers allow Web Bluetooth only on
+# Publishes the website in site/, and the remote page under /app/, on GitHub Pages. The remote page works over Bluetooth (browsers allow Web Bluetooth only on
 # secure pages, and the page the TV serves over Wi-Fi is plain HTTP). Same file as in the app.
 
 on:
@@ -9,6 +9,7 @@ on:
     paths:
       - "app/src/main/assets/**"
       - "web/**"
+      - "site/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -31,14 +32,16 @@ jobs:
 
       - name: Fill in the page
         run: |
-          mkdir -p _site
+          mkdir -p _site/app _site/img
+          cp -R site/. _site/
+          cp assets/logo.png docs/remote.png docs/remote-desktop.png docs/tv.jpg _site/img/
           # The TV fills these in with its name and kind; here the page takes them from the device it connects to.
           sed -e 's/%TV% - Webmote/Webmote/g' -e 's/%TV%/Webmote/g' -e 's/%KIND%/tv/g' \
-            app/src/main/assets/index.html > _site/index.html
+            app/src/main/assets/index.html > _site/app/index.html
           sed -e 's/%TV% - Webmote/Webmote/g' -e 's/%TV%/Webmote/g' \
-            app/src/main/assets/manifest.webmanifest > _site/manifest.webmanifest
-          if grep -q '%TV%\|%KIND%' _site/index.html _site/manifest.webmanifest; then echo "unfilled placeholder" >&2; exit 1; fi
-          cp web/icon-512.png web/icon-192.png web/apple-touch-icon.png _site/
+            app/src/main/assets/manifest.webmanifest > _site/app/manifest.webmanifest
+          if grep -q '%TV%\|%KIND%' _site/app/index.html _site/app/manifest.webmanifest; then echo "unfilled placeholder" >&2; exit 1; fi
+          cp web/icon-512.png web/icon-192.png web/apple-touch-icon.png _site/app/
           touch _site/.nojekyll
 
       - name: Upload

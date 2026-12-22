@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webmote: a remote for your Android TV, in the browser</title>
+<meta name="description" content="Control an Android TV or Google TV from the browser on any phone or computer. Nothing to install on the phone, and no account.">
+<meta property="og:title" content="Webmote">
+<meta property="og:description" content="Control an Android TV or Google TV from the browser on any phone or computer. Nothing to install on the phone, and no account.">
+<meta property="og:url" content="https://maxhayim.github.io/webmote/">
+<meta property="og:image" content="https://maxhayim.github.io/webmote/img/remote-desktop.png">
+<link rel="canonical" href="https://maxhayim.github.io/webmote/">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<nav><img src="img/logo.png" width="36" height="36" alt="">Webmote<a href="https://github.com/maxhayim/webmote">GitHub</a></nav>
+<div class="hero">
+<h1>Your phone is the TV remote</h1>
+<p class="lead">Install Webmote on your Android TV or Google TV. Then any phone, tablet or computer can control it from the browser, with no app to install and no account.</p>
+<div class="go">
+  <a class="btn" href="https://github.com/maxhayim/webmote/releases/latest">Get Webmote for the TV</a>
+  <a class="btn alt" href="app/">Open the Bluetooth remote</a>
+</div>
+<p class="hint">On the same Wi-Fi as the TV, just scan its QR code. The Bluetooth remote is for when you aren't, and needs Webmote 0.5.0 on the TV, which isn't released yet.</p>
+<figure class="phone"><img src="img/remote.png" width="392" height="767" alt="The remote on a phone: a direction pad with OK, volume, Back, Home, play, mute, Apps and Keyboard"></figure>
+</div>
+</div></header>
+<main>
+<section><div class="wrap">
+<h2>Start using it</h2>
+<ol>
+  <li>Download the APK from the <a href="https://github.com/maxhayim/webmote/releases/latest">latest release</a> and install it on the TV.</li>
+  <li>Open Webmote on the TV and switch on its remote service.</li>
+  <li>Scan the QR code with your phone, or open the address shown on the TV, and type the PIN.</li>
+</ol><p>Your browser stays paired. The <a href="https://github.com/maxhayim/webmote#installation-and-setup">installation guide</a> also covers TVs that hide the remote service setting.</p>
+</div></section>
+<section><div class="wrap">
+<h2>What it does</h2>
+<dl>
+  <dt>The whole remote</dt><dd>Direction pad, OK, Back, Home, volume, mute and play or pause. Hold to repeat.</dd>
+  <dt>Apps</dt><dd>See every app on the TV and tap one to open it.</dd>
+  <dt>Keyboard</dt><dd>Type searches on your phone instead of on the TV. Some apps, such as Netflix, can't receive typed text.</dd>
+  <dt>On a computer</dt><dd>The remote spreads out to fit the window, and your keyboard's arrow keys work too.</dd>
+  <dt>Home Assistant</dt><dd>Add each TV as a media player and a remote. <a href="https://github.com/maxhayim/webmote#home-assistant">Setup guide</a></dd>
+  <dt>In the car</dt><dd>On an Android car screen it switches to large track and volume buttons, for passengers. This hasn't been tested in a car yet. <a href="https://github.com/maxhayim/webmote#in-the-car">More</a></dd>
+</dl>
+</div></section>
+<section><div class="wrap">
+<h2>See it</h2>
+<div class="shots"><figure><img class="frame" src="img/remote-desktop.png" width="1200" height="784" alt="The remote in a wide browser window" loading=lazy><figcaption>In a computer's browser, with a demo TV.</figcaption></figure><figure><img class="frame" src="img/tv.jpg" width="1280" height="720" alt="Webmote on the TV, with the address and PIN blurred" loading=lazy><figcaption>On the TV. The address and PIN are blurred.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap">
+<h2>Private to your home</h2>
+<p>Only devices on your home network can connect, and each one needs the PIN from the TV. Wrong guesses lock pairing for a while, and New PIN signs everyone out.</p><p>There are no accounts and no tracking. Webmote only goes online to check GitHub for updates.</p>
+</div></section>
+<section><div class="wrap">
+<h2>The Bluetooth remote</h2>
+<p>This is for a TV or car screen your phone can't reach over Wi-Fi. It is the same remote with the same PIN, and it runs from this website.</p><dl>
+  <dt>On the TV</dt><dd>Webmote 0.5.0 with Bluetooth remote switched on. Until 0.5.0 is released, you have to <a href="https://github.com/maxhayim/webmote#from-source">build it from source</a>.</dd>
+  <dt>On your phone or computer</dt><dd>Chrome on Android or a computer, or the free Bluefy browser on iPhone and iPad. Safari and Firefox can't do this.</dd>
+</dl><p><a class="btn" href="app/">Open the Bluetooth remote</a></p>
+</div></section>
+<section><div class="wrap">
+<h2>Tested on</h2>
+<p>Android 9 or newer. Used on a MOKA R8G (Android 14), an ASUS M1G (Android 11) and a Wanbo T6 Max projector (Android 9). On Android 9 to 12, the direction pad works in most apps but not all.</p><p><a href="https://github.com/maxhayim/webmote#tested-on">Exactly what was checked</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">Android TV and Google TV are trademarks of Google LLC. Not affiliated with Google. MIT License. <a href="https://github.com/maxhayim/webmote">Source on GitHub</a> · <a href="https://github.com/maxhayim/webmote/issues">Report a problem</a></div></footer>
+
+</body>
+</html>

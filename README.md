@@ -22,6 +22,8 @@
 
 <h1>Webmote</h1>
 
+<p><strong>Website:</strong> <a href="https://maxhayim.github.io/webmote/">maxhayim.github.io/webmote</a></p>
+
 <p>Webmote is an open-source remote for Android TV and Google TV that works in a web browser. Install it on the TV, open the address it shows on any phone, tablet or computer on the same Wi-Fi, type the PIN from the TV screen, and you have a remote like Google TV's: D-pad, OK, Back, Home, volume, play/pause, an Apps sheet and a keyboard for typing searches.</p>
 
 <p>There is nothing to install on the phone and no account to sign in to, and nothing leaves your home network. Add the page to your phone's home screen and it opens full screen, like an app.</p>
@@ -143,7 +145,7 @@ TV_HOST=&lt;tv ip&gt; ./install.sh
 
 <ol>
   <li>On the TV or head unit, open <strong>Webmote</strong> and switch on <strong>Bluetooth remote</strong> (allow it if asked). It stays off until you do.</li>
-  <li>On the phone, open <a href="https://maxhayim.github.io/webmote/">maxhayim.github.io/webmote</a> in <strong>Chrome</strong> (Android or a computer) or the free <strong>Bluefy</strong> browser (iPhone and iPad: Safari has no Web Bluetooth), and tap <strong>Connect</strong>.</li>
+  <li>On the phone, open <a href="https://maxhayim.github.io/webmote/app/">maxhayim.github.io/webmote/app</a> in <strong>Chrome</strong> (Android or a computer) or the free <strong>Bluefy</strong> browser (iPhone and iPad: Safari has no Web Bluetooth), and tap <strong>Connect</strong>.</li>
   <li>Pick the TV or head unit from the list, then type the PIN it shows. That browser stays paired with it; next time, tap Connect and pick it again.</li>
 </ol>
 
